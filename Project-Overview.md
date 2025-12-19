@@ -57,6 +57,6 @@ Currently, the following features are planned and assigned:
 4. **Cart Page** (Assigned to: Wezza)
 5. **Order Page** (Assigned to: Assem)
 6. **Payment Integration** (Assigned to: Assem)
-7. **Engineering Tools Page** (Assigned to: Assem)
+7. **Engineering Tools Page** (Assigned to: Hamza)
 8. **Textbooks Page** (Assigned to: Hamza)
 9. **Bags & Gear Page** (Assigned to: Hamza)
